@@ -4,7 +4,7 @@ Messagerie chiffrée, dans une page web. Deux modes :
 
 - **Normal** : par internet. On échange un code ami, sans numéro ni compte.
 - **Bluetooth** : sans réseau, avec quelqu'un de proche qui a l'appli Blink installée et ouverte.
-  Il faut Chrome, Edge, Opera ou Samsung Internet. Safari et Firefox n'ont pas le Bluetooth.
+  Chrome, Edge, Opera, Samsung Internet ; Safari sur iPhone avec l’extension gratuite beacio (iOS 18 ou plus). Pas Firefox.
 
 Aussi : groupes, photos, vocaux, stories de 24 h, photo de profil, couleur au choix.
 
