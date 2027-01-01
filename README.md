@@ -3,8 +3,8 @@
 Messagerie chiffrée, dans une page web. Deux modes :
 
 - **Normal** : par internet. On cherche un pseudo ou on scanne un QR code, sans numéro ni compte.
-- **Bluetooth** : sans réseau, avec quelqu'un de proche qui a l'appli Blink installée et ouverte.
-  Chrome, Edge, Opera, Samsung Internet ; Safari sur iPhone avec l’extension gratuite beacio (iOS 18 ou plus). Pas Firefox.
+- **Bluetooth** : sans réseau, avec quelqu’un de tout proche.
+  Sur iPhone : Safari avec l’extension gratuite beacio, des deux côtés, et rien d’autre. Ailleurs : Chrome, Edge, Opera ou Samsung Internet, avec en face l’appli Blink ou un iPhone rendu visible. Pas Firefox.
 
 Aussi : groupes, photos, vocaux, stories de 24 h, photo de profil, couleur au choix.
 
