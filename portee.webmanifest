@@ -1,0 +1,18 @@
+{
+ "name": "Portée",
+ "short_name": "Portée",
+ "start_url": "portee.html",
+ "scope": "portee",
+ "display": "standalone",
+ "background_color": "#1757dd",
+ "theme_color": "#1757dd",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "portee-icone.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
