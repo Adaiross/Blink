@@ -2,7 +2,7 @@
 
 Messagerie chiffrée, dans une page web. Deux modes :
 
-- **Normal** : par internet. On échange un code ami, sans numéro ni compte.
+- **Normal** : par internet. On cherche un pseudo ou on scanne un QR code, sans numéro ni compte.
 - **Bluetooth** : sans réseau, avec quelqu'un de proche qui a l'appli Blink installée et ouverte.
   Chrome, Edge, Opera, Samsung Internet ; Safari sur iPhone avec l’extension gratuite beacio (iOS 18 ou plus). Pas Firefox.
 

@@ -1,5 +1,5 @@
-// Garde Blink utilisable sans internet (utile pour le Bluetooth). Version 240a229e89
-const C = 'blink-240a229e89', F = ['./', 'index.html', 'blink.webmanifest', 'icone.png'];
+// Garde Blink utilisable sans internet (utile pour le Bluetooth). Version e01109b101
+const C = 'blink-e01109b101', F = ['./', 'index.html', 'blink.webmanifest', 'icone.png'];
 addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(F)).then(() => skipWaiting())));
 addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('blink-') && x !== C).map(x => caches.delete(x)))).then(() => clients.claim())));
 addEventListener('fetch', e => { if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return; e.respondWith(fetch(e.request).then(r => { if (r.ok) { const k = r.clone(); e.waitUntil(caches.open(C).then(c => c.put(e.request, k))); } return r; }).catch(() => caches.match(e.request, { ignoreSearch: true }))); });
